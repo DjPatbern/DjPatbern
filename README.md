@@ -20,6 +20,7 @@ I enjoy turning complex ideas into intuitive digital experiences, writing mainta
 - TypeScript
 - HTML5 & CSS3
 - Python
+- C#
 
 **Frontend Development**
 - React.js
